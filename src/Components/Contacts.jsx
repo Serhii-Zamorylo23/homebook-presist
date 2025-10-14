@@ -7,23 +7,25 @@ const List = styled.ul`
   row-gap: 10px;
   list-style: none;
 `;
-const Button=styled.button`
+const Button = styled.button`
   transition-duration: 0.3s;
   margin-left: 10px;
-  &:hover{
+  &:hover {
     transition-duration: 0.5s;
     background: #a02c2c;
     color: white;
     border: none;
   }
-`
+`;
 const Contacts = () => {
-  const contacts = useSelector(state => state.contacts);
-  const filter = useSelector(state => state.filter);
-  const visibleContacts = (contacts || []).filter(contact => contact.name?.toLowerCase().includes((filter || '').toLowerCase()));
-  const dispatch=useDispatch()
-  const contactId=(event)=>{
-    dispatch(Delete(event.target.id))
+  const contacts = useSelector((state) => state.contacts);
+  const filter = useSelector((state) => state.filter);
+  const visibleContacts = (contacts || []).filter((contact) =>
+    contact.name?.toLowerCase().includes((filter || "").toLowerCase())
+  );
+  const dispatch = useDispatch();
+  const contactId = (event) => {
+    dispatch(Delete(event.target.id));
   };
 
   return (
@@ -42,4 +44,4 @@ const Contacts = () => {
   );
 };
 
-export default Contacts
+export default Contacts;
