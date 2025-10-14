@@ -1,13 +1,13 @@
 {
   "files": {
-    "main.css": "/homebook-toolkit-slice/static/css/main.f855e6bc.css",
-    "main.js": "/homebook-toolkit-slice/static/js/main.f719d2ec.js",
-    "index.html": "/homebook-toolkit-slice/index.html",
-    "main.f855e6bc.css.map": "/homebook-toolkit-slice/static/css/main.f855e6bc.css.map",
-    "main.f719d2ec.js.map": "/homebook-toolkit-slice/static/js/main.f719d2ec.js.map"
+    "main.css": "/homebook-presist/static/css/main.f855e6bc.css",
+    "main.js": "/homebook-presist/static/js/main.54b46095.js",
+    "index.html": "/homebook-presist/index.html",
+    "main.f855e6bc.css.map": "/homebook-presist/static/css/main.f855e6bc.css.map",
+    "main.54b46095.js.map": "/homebook-presist/static/js/main.54b46095.js.map"
   },
   "entrypoints": [
     "static/css/main.f855e6bc.css",
-    "static/js/main.f719d2ec.js"
+    "static/js/main.54b46095.js"
   ]
 }
